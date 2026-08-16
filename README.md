@@ -104,6 +104,7 @@ Every tool below is marked with whether it has a real free tier — not just a t
 | [Pika](https://pika.art) | Quick text/image-to-video clips | 💚 |
 | [Clipwing](https://clipwing.pro) | Cuts long videos into short clips automatically | 💳 |
 | [Descript](https://www.descript.com) | Edit video by editing the transcript text | 💚 |
+| [videos.social](https://videos.social/?utm_source=noureslem-best-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d) | Turn blogs, PDFs, and prompts into editable faceless videos | 💚 |
 
 **[⬆ Back to top](#-table-of-contents)**
 
