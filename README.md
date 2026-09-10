@@ -58,6 +58,7 @@ Every tool below is marked with whether it has a real free tier — not just a t
 | Tool | What it's good for | Tier |
 |---|---|---|
 | [Grammarly](https://www.grammarly.com) | Grammar, tone, and clarity checking as you type | 💚 |
+| [ResumeAI](https://withresumeai.com/) | Free ATS checker and AI resume builder (3/day anon, 10/day free) | 💚 |
 | [QuillBot](https://quillbot.com) | Paraphrasing and summarizing long text | 💚 |
 | [Notion AI](https://www.notion.so/product/ai) | Drafting and Q&A directly inside your notes/docs | 💳 |
 | [Sudowrite](https://www.sudowrite.com) | Fiction-focused writing assistant for authors | 💳 |
